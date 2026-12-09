@@ -1,5 +1,5 @@
 // ASN Information in US. (https://github.com/missuo/ASN-China) 
-// Last Updated: UTC 2026-12-08 04:40:23
+// Last Updated: UTC 2026-12-09 01:28:58
 // Made by Vincent, All rights reserved. 
 
 IP-ASN,6939 // Hurricane Electric LLC
@@ -187,7 +187,6 @@ IP-ASN,13649 // Flexential Colorado Corp.
 IP-ASN,33651 // Comcast Cable Communications, LLC
 IP-ASN,20340 // CallTower, Inc.
 IP-ASN,46475 // Limestone Networks, Inc.
-IP-ASN,7015 // Comcast Cable Communications, LLC
 IP-ASN,63293 // Facebook, Inc.
 IP-ASN,41041 // Conversant LLC
 IP-ASN,35008 // Kerfuffle, LLC
@@ -337,7 +336,7 @@ IP-ASN,36459 // GitHub, Inc.
 IP-ASN,62 // CyrusOne LLC
 IP-ASN,27064 // DoD Network Information Center
 IP-ASN,203729 // June Slater
-IP-ASN,11426 // Charter Communications Inc
+IP-ASN,11426 // Charter Communications LLC
 IP-ASN,3580 // Planet Networks
 IP-ASN,30517 // Missouri Network Alliance, LLC
 IP-ASN,11158 // NTT America, Inc.
