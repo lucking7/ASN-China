@@ -1,5 +1,5 @@
 // ASN Information in Japan. (https://github.com/missuo/ASN-China) 
-// Last Updated: UTC 2026-12-13 06:05:55
+// Last Updated: UTC 2026-12-15 12:16:08
 // Made by Vincent, All rights reserved. 
 
 IP-ASN,214675 // Hidenori Matsuo
@@ -49,26 +49,26 @@ IP-ASN,7524 // ITEC HANKYU HANSHIN CO.,LTD.
 IP-ASN,4685 // Asahi Net
 IP-ASN,10000 // Nagasaki Cable Media Inc.
 IP-ASN,7506 // GMO Internet, Inc.
-IP-ASN,4680 // Mitsubishi Electric Information Network Corporation
 IP-ASN,3258 // xTom Japan Corporation
 IP-ASN,2527 // Sony Network Communications Inc.
 IP-ASN,24284 // CyberAgent, Inc.
+IP-ASN,23780 // CTB Media Inc.
 IP-ASN,18081 // Kintetsu Cable Network Co., Ltd.
 IP-ASN,9607 // BroadBand Tower, Inc.
 IP-ASN,4694 // IDC Frontier Inc.
+IP-ASN,4680 // Mitsubishi Electric Information Network Corporation
 IP-ASN,45691 // DODO K.K.
-IP-ASN,23780 // CTB Media Inc.
 IP-ASN,131923 // MCAT Ltd.
 IP-ASN,9824 // JCOM Co., Ltd.
 IP-ASN,7687 // TOYOTA SYSTEMS CORPORATION
 IP-ASN,7530 // BroadBand Tower, Inc.
 IP-ASN,7516 // TOHKnet Co.,Inc.
 IP-ASN,59126 // NCT CO.,LTD.
+IP-ASN,45686 // INTERNET MULTIFEED CO.
 IP-ASN,18126 // Chubu Telecommunications Company, Inc.
 IP-ASN,9622 // Kurashiki Cable TV
 IP-ASN,9351 // ZTV CO.,LTD
 IP-ASN,7511 // SYNAPSE Co.,Ltd.
-IP-ASN,45686 // INTERNET MULTIFEED CO.
 IP-ASN,38628 // HIMEJI CABLE TELEVISION CORPORATION
 IP-ASN,24279 // SENDAI CATV CO.,LTD.
 IP-ASN,24271 // Iruma CATV co.
@@ -165,6 +165,7 @@ IP-ASN,7667 // KDDI Research, Inc.
 IP-ASN,59103 // SoftEther Corporation
 IP-ASN,45687 // Minamikyusyu CableTV Net Inc.
 IP-ASN,38639 // NTT DOCOMO BUSINESS, Inc.
+IP-ASN,37904 // BBIX, Inc.
 IP-ASN,24251 // Iwakuni Cable Network Corporation
 IP-ASN,23822 // HAGI Television Co., Ltd.
 IP-ASN,23661 // CLARA, Inc.
@@ -188,6 +189,7 @@ IP-ASN,9615 // TOYOHASHI CABLE NETWORK INC.
 IP-ASN,63997 // Tsukaeru.net, Web Hosting Company, Japan
 IP-ASN,59097 // Okinawa Cross Head Co., Ltd.
 IP-ASN,4697 // Nippon Telegraph and Telephone Corporation
+IP-ASN,38074 // SDCC Japan-West Area
 IP-ASN,2915 // BBIX, Inc.
 IP-ASN,24289 // Kagawa T.V Broadcast Network Co,.Ltd
 IP-ASN,23818 // JETINTERNET Corporation
@@ -205,10 +207,8 @@ IP-ASN,59110 // BPS Inc.
 IP-ASN,58650 // Warabi Cable Vision Co., Ltd.
 IP-ASN,55387 // Japan Communication Inc.
 IP-ASN,38644 // INTERNET MULTIFEED CO.
-IP-ASN,38074 // SDCC Japan-West Area
 IP-ASN,37918 // NTT, Inc.
 IP-ASN,37908 // KIBI Cable Television Co.,Ltd.
-IP-ASN,37904 // BBIX, Inc.
 IP-ASN,24252 // Japan Registry Service Co., Ltd.
 IP-ASN,23618 // Ibara Broadcasting Company
 IP-ASN,151385 // Japanet Holdings Co.,Ltd.
@@ -265,6 +265,7 @@ IP-ASN,18092 // Kyushu Tele Communications Company
 IP-ASN,7514 // Computer Engineering & Consulting, Ltd.
 IP-ASN,55381 // CITY-CABLE SHUNAN Corporation
 IP-ASN,152873 // Neodyland
+IP-ASN,131971 // Japan Network Information Center
 IP-ASN,7521 // INTERNET MULTIFEED CO.
 IP-ASN,59116 // AIG Technologies KK
 IP-ASN,55392 // INTERNET MULTIFEED CO.
@@ -273,7 +274,6 @@ IP-ASN,24282 // KAGOYA JAPAN Inc.
 IP-ASN,151371 // PAINA Information Development
 IP-ASN,139345 // Hyve Managed Hosting Corp Inc
 IP-ASN,137508 // Toko Communications Co., Ltd.
-IP-ASN,131971 // Japan Network Information Center
 IP-ASN,9999 // AT TOKYO Corporation
 IP-ASN,59093 // IMABARI CATV CORPORATION
 IP-ASN,24295 // PacketFabric (Japan) Co., Ltd.
@@ -376,6 +376,7 @@ IP-ASN,7684 // SAKURA Internet Inc.
 IP-ASN,7665 // Okayama Prefectural Government
 IP-ASN,7513 // Hitachi Systems, Ltd.
 IP-ASN,7502 // Advanced Software Technology & Management
+IP-ASN,63791 // doornoc
 IP-ASN,63785 // Fukuoka University
 IP-ASN,63783 // Chiba University of Commerce
 IP-ASN,63773 // dual&Co. Inc.
@@ -552,7 +553,6 @@ IP-ASN,63801 // DODO K.K.
 IP-ASN,63799 // Ghost Network
 IP-ASN,63795 // RoutelNet
 IP-ASN,63794 // ILKS Inc.
-IP-ASN,63791 // doornoc
 IP-ASN,63789 // NeXtWEB Corporation
 IP-ASN,63784 // Digital Agency
 IP-ASN,63777 // National Institutes of Natural Sciences National Astronomical Observatory of JAPAN
@@ -758,6 +758,7 @@ IP-ASN,23748 // Cat Networks K.K.
 IP-ASN,219065 // CHENGYUAN HE
 IP-ASN,218871 // Kazuto Nishio
 IP-ASN,218097 // HAOCHEN LIU
+IP-ASN,217824 // Numlinx LLC
 IP-ASN,215239 // Show Corporation
 IP-ASN,214772 // CHEN LUOAN
 IP-ASN,214430 // Takahiro Fukushima

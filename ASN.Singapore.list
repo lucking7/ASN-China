@@ -1,5 +1,5 @@
 // ASN Information in Singapore. (https://github.com/missuo/ASN-China) 
-// Last Updated: UTC 2026-12-13 06:05:56
+// Last Updated: UTC 2026-12-15 12:16:08
 // Made by Vincent, All rights reserved. 
 
 IP-ASN,24482 // SG.GS
@@ -7,8 +7,8 @@ IP-ASN,132337 // Axclusive
 IP-ASN,18106 // Viewqwest Pte Ltd
 IP-ASN,64049 // Reliance Jio Infocomm Pte Ltd Singapore
 IP-ASN,139341 // ACE
-IP-ASN,38001 // NewMedia Express Pte Ltd
 IP-ASN,4657 // StarHub Ltd
+IP-ASN,38001 // NewMedia Express Pte Ltd
 IP-ASN,24115 // Equinix
 IP-ASN,151326 // DCConnect Communication Pte. Ltd.
 IP-ASN,139057 // Edgenext Legend Dynasty Pte. Ltd.
@@ -27,26 +27,26 @@ IP-ASN,212628 // ARTRUBY PTE. LTD.
 IP-ASN,154324 // AltusCloud Pte. Ltd.
 IP-ASN,131219 // Indosat Singapore Pte. Ltd.
 IP-ASN,17547 // M1 NET LTD
-IP-ASN,4773 // MobileOne Ltd. Mobile/Internet Service Provider Singapore
 IP-ASN,931 // Hyonix
 IP-ASN,56308 // TELEKOMUNIKASI INDONESIA INTERNATIONAL, PTE.LTD
+IP-ASN,4773 // MobileOne Ltd. Mobile/Internet Service Provider Singapore
 IP-ASN,150436 // Byteplus Pte. Ltd.
 IP-ASN,3758 // SingNet
 IP-ASN,4628 // Pacific Internet Pte Ltd
 IP-ASN,55518 // Singapore Internet Exchange Limited
-IP-ASN,138699 // TIKTOK PTE. LTD.
 IP-ASN,10024 // LGA International
+IP-ASN,138699 // TIKTOK PTE. LTD.
 IP-ASN,23855 // Singapore Advanced Research and Education Network
-IP-ASN,4844 // SuperInternet ACCESS Pte Ltd
 IP-ASN,137991 // Lifeway Singapore Pte. Ltd.
+IP-ASN,4844 // SuperInternet ACCESS Pte Ltd
 IP-ASN,139225 // Whatbox Inc.
+IP-ASN,23856 // SPTEL PTE. LTD.
 IP-ASN,140577 // Ahrefs Pte Ltd
 IP-ASN,135530 // Acronis Asia Pte. Ltd
 IP-ASN,140719 // 201309973N
 IP-ASN,134363 // EZIT Solutions Pte Ltd
-IP-ASN,23856 // SPTEL PTE. LTD.
-IP-ASN,963 // N963 PTE. LTD.
 IP-ASN,154343 // AGILENAAS GLOBAL SERVICE PTE.LTD
+IP-ASN,963 // N963 PTE. LTD.
 IP-ASN,56897 // REDSWITCHES PTE. LTD.
 IP-ASN,142160 // JOYO TECHNOLOGY PTE. LTD.
 IP-ASN,134148 // SingAREN
@@ -54,8 +54,8 @@ IP-ASN,138552 // RTB HOUSE PTE. LTD.
 IP-ASN,132829 // Nevigate Communications (S) Pte Ltd
 IP-ASN,134078 // NETPLUZ HOLDINGS PRIVATE LIMITED
 IP-ASN,7595 // Readyspace Cloud Services
-IP-ASN,141995 // Contabo Asia Private Limited
 IP-ASN,64010 // BasicBrix LLP
+IP-ASN,141995 // Contabo Asia Private Limited
 IP-ASN,4817 // Simba Telecom Pte Ltd
 IP-ASN,197537 // WISDOM CLOUD INTERNET TECHNOLOGY PTE. LTD.
 IP-ASN,152719 // UIT GLOBAL PTE. LTD.
@@ -102,6 +102,7 @@ IP-ASN,213122 // Krixe Pte. Ltd.
 IP-ASN,134677 // Dromatics Systems Pte Ltd
 IP-ASN,45938 // 3 Tai Seng drive # 04-00
 IP-ASN,142002 // Scloud Pte Ltd
+IP-ASN,134963 // Alibaba Cloud (Singapore) Private Limited
 IP-ASN,133748 // CORETEL NETWORKS (INTERNATIONAL) PTE LTD
 IP-ASN,133426 // Northtelecom PTE LTD
 IP-ASN,9874 // StarHub Ltd
@@ -111,7 +112,6 @@ IP-ASN,149020 // WebHorizon Internet Services
 IP-ASN,141180 // HUAWEI INTERNATIONAL PTE. LTD.
 IP-ASN,140666 // ANY DIGITAL PTE. LTD.
 IP-ASN,137962 // GREYPANEL PTE LTD
-IP-ASN,134963 // Alibaba Cloud (Singapore) Private Limited
 IP-ASN,10146 // Ford Motor Company
 IP-ASN,59345 // CME Group Singapore Operations Pte Ldt.
 IP-ASN,401581 // Infolink Technologies LLC
@@ -139,11 +139,11 @@ IP-ASN,151495 // Lelantos Pte Ltd
 IP-ASN,149493 // HRT SG PTE. LTD.
 IP-ASN,140592 // GOVERNMENT TECHNOLOGY AGENCY
 IP-ASN,138433 // GMO GlobalSign Pte Ltd
+IP-ASN,138341 // SHOPEE SINGAPORE PRIVATE LIMITED
 IP-ASN,138199 // Transatel
 IP-ASN,137563 // Flow Traders Asia Pte. Ltd.
 IP-ASN,137190 // STRAITDEER PTE. LTD.
 IP-ASN,136968 // SingAREN
-IP-ASN,136537 // SQUAREPOINT OPERATIONS PRIVATE LIMITED
 IP-ASN,135354 // NAVER BUSINESS PLATFORM ASIA PACIFIC PTE. LTD.
 IP-ASN,131475 // Singapore Institute of Technology
 IP-ASN,10082 // Morgan Stanley Management Service (Singapore) Pte. Ltd
@@ -159,6 +159,7 @@ IP-ASN,4352 // EMERSON ASIA PACIFIC PRIVATE LIMITED
 IP-ASN,38532 // Exabytes Network (Singapore) Pte. Ltd.
 IP-ASN,24467 // Deutsche Bank APAC RHO in Singapore Internet AS
 IP-ASN,23864 // Singapre Advance Research and Education Network - National Grid Office - IHPC
+IP-ASN,23728 // Republic Polytechnic. Multihoming AS Singapore
 IP-ASN,209942 // AIRGSM PTE. LTD
 IP-ASN,203513 // Alibaba Cloud (Singapore) Private Limited
 IP-ASN,17617 // Nanyang Polytechnic
@@ -174,8 +175,8 @@ IP-ASN,138608 // Cloud Host Pte Ltd
 IP-ASN,138606 // Suga Pte. Ltd
 IP-ASN,138481 // Lear Corporation
 IP-ASN,138463 // Interactive Brokers Singapore Pte. Ltd
-IP-ASN,138341 // SHOPEE SINGAPORE PRIVATE LIMITED
 IP-ASN,137061 // Flex Ltd.
+IP-ASN,136537 // SQUAREPOINT OPERATIONS PRIVATE LIMITED
 IP-ASN,136169 // DBS Bank Ltd
 IP-ASN,135525 // Exoduspoint Capital Management Singapore, Pte. Ltd.
 IP-ASN,134789 // OPTICALHASH COMMUNICATIONS PTE LTD
@@ -218,7 +219,6 @@ IP-ASN,24546 // BP Pte Limited, Energy Company, Singapore
 IP-ASN,24331 // eBay Inc ASIA ASN eCommerce San Jose
 IP-ASN,24038 // Fujitsu Asia Pte Ltd, NOC and RIM
 IP-ASN,23920 // Asia Mediatel Pte Ltd
-IP-ASN,23728 // Republic Polytechnic. Multihoming AS Singapore
 IP-ASN,23703 // RigNet, Communication to remote locations in Asia/Pacific.
 IP-ASN,216245 // CYBERJET PTE. LTD.
 IP-ASN,213845 // Cylix Pte. Ltd.
