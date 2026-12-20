@@ -1,5 +1,5 @@
 // ASN Information in Hong Kong. (https://github.com/missuo/ASN-China) 
-// Last Updated: UTC 2026-12-19 19:22:11
+// Last Updated: UTC 2026-12-20 19:39:33
 // Made by Vincent, All rights reserved. 
 
 IP-ASN,63927 // RISE
@@ -10,8 +10,8 @@ IP-ASN,9304 // HGC Global Communications Limited
 IP-ASN,10099 // China Unicom Global
 IP-ASN,3491 // PCCW Global
 IP-ASN,138915 // Kaopu Cloud HK Limited
-IP-ASN,60539 // Huicast Telecom Limited
 IP-ASN,136907 // HUAWEI CLOUDS
+IP-ASN,60539 // Huicast Telecom Limited
 IP-ASN,64096 // INTERNET HARBOR INTERNATIONAL CO.,LIMITED
 IP-ASN,138997 // Eons Data Communications Limited
 IP-ASN,9381 // HKBN Enterprise Solutions HK Limited
@@ -23,22 +23,22 @@ IP-ASN,38008 // Aperture Science Limited
 IP-ASN,59217 // Azonne Limited
 IP-ASN,17984 // PCCW Global (HK) Ltd.
 IP-ASN,17561 // LARUS Limited
-IP-ASN,51847 // Nearoute Limited
 IP-ASN,140570 // Hong Kong Beecloud System Technology Services Limited
+IP-ASN,51847 // Nearoute Limited
 IP-ASN,17497 // Liasail Global Hongkong Limited
 IP-ASN,64050 // BGP Network Limited
 IP-ASN,4058 // CITIC Telecom International CPC Limited
-IP-ASN,153371 // BACK WAVES LIMITED
 IP-ASN,9886 // CTCSCI TECH LIMITED
+IP-ASN,153371 // BACK WAVES LIMITED
+IP-ASN,49304 // SAKURA LINK LIMITED
 IP-ASN,4862 // Orange Business AS for Asia
 IP-ASN,136897 // Enjoyvc Cloud Group Limited.
 IP-ASN,154809 // GLOBEX TRADING CO. LIMITED
+IP-ASN,152848 // asdf.hk
 IP-ASN,135391 // AOFEI DATA INTERNATIONAL COMPANY LIMITED
 IP-ASN,10103 // HK Broadband Network Ltd.
-IP-ASN,152848 // asdf.hk
-IP-ASN,49304 // SAKURA LINK LIMITED
-IP-ASN,17433 // Hytron Network Services Limited
 IP-ASN,210532 // HERITAGE GLOBAL TRADING CO. LIMITED
+IP-ASN,17433 // Hytron Network Services Limited
 IP-ASN,140951 // IPTP Networks
 IP-ASN,133372 // Interaptus Limited
 IP-ASN,63981 // 43/F, AIA Tower, 183 Electric Road, North Point, Hong Kong
@@ -47,30 +47,30 @@ IP-ASN,152194 // CTG Server Limited
 IP-ASN,135377 // UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 IP-ASN,56971 // CGI GLOBAL LIMITED
 IP-ASN,17476 // CloudRadium (HK) Limited
+IP-ASN,137983 // TIANFENG (HONG KONG) COMMUNICATIONS LIMITED
 IP-ASN,137263 // NETEASE HONG KONG LIMITED
-IP-ASN,202746 // Europeer Ltd.
 IP-ASN,4515 // PCCW IMS Ltd (PCCW Business Internet Access)
+IP-ASN,202746 // Europeer Ltd.
 IP-ASN,9231 // China Mobile Hong Kong Company Limited
 IP-ASN,154346 // OceanBlue Cloud Technology Limited
-IP-ASN,55933 // Cloudie Limited
 IP-ASN,134176 // Cloudie Limited
 IP-ASN,136744 // DREAM POWER TECHNOLOGY LIMITED
+IP-ASN,55933 // Cloudie Limited
 IP-ASN,135158 // Softnet Limited
 IP-ASN,131274 // Cypresstel Global Network
 IP-ASN,137969 // HONG KONG BRIDGE INFO-TECH LIMITED
 IP-ASN,134835 // Starry Network Limited
 IP-ASN,133199 // SonderCloud Limited
+IP-ASN,139299 // FGHRSH STUDIO
 IP-ASN,9908 // HK Cable TV Ltd
 IP-ASN,140227 // Hong Kong Communications International Co., Limited
-IP-ASN,137983 // TIANFENG (HONG KONG) COMMUNICATIONS LIMITED
-IP-ASN,216458 // Hardcore Communication Co., Limited
 IP-ASN,45187 // Rackspace IT Hosting AS IT Hosting Provider Hong Kong
-IP-ASN,139299 // FGHRSH STUDIO
+IP-ASN,216458 // Hardcore Communication Co., Limited
 IP-ASN,7617 // CTM (HK) Limited
+IP-ASN,134548 // DXTL Tseung Kwan O Service
 IP-ASN,10098 // Towngas Telecommunications Fixed Network Ltd
 IP-ASN,9266 // Fiveways International Limited
 IP-ASN,135338 // STARCLOUD INFORMATION LIMITED
-IP-ASN,134548 // DXTL Tseung Kwan O Service
 IP-ASN,18013 // ASLINE LIMITED
 IP-ASN,10222 // Multibyte Info Technology Limited
 IP-ASN,134196 // ANYUN INTERNET TECHNOLOGY (HK) CO.,LIMITED
@@ -79,14 +79,14 @@ IP-ASN,63888 // DATAWING LIMITED
 IP-ASN,137207 // Joint Universities Computer Centre Limited
 IP-ASN,150706 // Hong Kong Zhengxing Technology Co., Ltd.
 IP-ASN,152918 // Liberally Network LLC
+IP-ASN,138995 // Antbox Networks Limited
 IP-ASN,10118 // Hutchison Telephone Company Limited
 IP-ASN,4641 // The Hong Kong Internet Exchange Limited
 IP-ASN,17924 // SmarTone Mobile Communications Ltd
-IP-ASN,138995 // Antbox Networks Limited
 IP-ASN,137897 // PAN-LIAN TECHNOLOGY CO., LIMITED
 IP-ASN,9729 // iAdvantage Limited
-IP-ASN,4760 // HKT Limited
 IP-ASN,151338 // POLONETWORK LIMITED
+IP-ASN,4760 // HKT Limited
 IP-ASN,152179 // GLOBAL COMMUNICATION NETWORK LIMITED
 IP-ASN,142132 // 263 Global Communications Limited
 IP-ASN,132139 // VECLOUD LIMITED
@@ -97,9 +97,9 @@ IP-ASN,133527 // HuaBo Technology International Limited
 IP-ASN,9312 // xTom
 IP-ASN,63928 // Freecomm Hong Kong Limited
 IP-ASN,58779 // i4HK Limited
-IP-ASN,38176 // ABS - Agility Beyond Space
 IP-ASN,137816 // Cloud Net Technologies Limited
 IP-ASN,59360 // BBIX HONG KONG
+IP-ASN,38176 // ABS - Agility Beyond Space
 IP-ASN,218767 // SYUAN TRADING LIMITED
 IP-ASN,133077 // 13/F East Wing, Warwick House, Taikoo Place, 979 King's Road, Quarry Bay, Hong Kong
 IP-ASN,55355 // ISP
@@ -116,6 +116,7 @@ IP-ASN,56190 // ACME Universal Co.
 IP-ASN,38478 // SunnyVision Limited
 IP-ASN,17554 // Citic Telecom International (Data) Limited.
 IP-ASN,149042 // Silicon Cloud Global (US)
+IP-ASN,139750 // IDCServices.net Inc
 IP-ASN,139327 // UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 IP-ASN,138415 // Yancy Limited
 IP-ASN,133929 // TWOWIN CO., LIMITED
@@ -124,19 +125,19 @@ IP-ASN,58627 // OneAsia Network Limited
 IP-ASN,4658 // 2012 Limited / Netfront
 IP-ASN,38186 // Forewin Telecom Group Limited, ISP at HK
 IP-ASN,141721 // Asia Satellite Telecommunications Co. Ltd.
-IP-ASN,139750 // IDCServices.net Inc
+IP-ASN,139021 // West263 International Limited
 IP-ASN,135330 // ADCDATA.COM
 IP-ASN,133115 // HK Kwaifong Group Limited
 IP-ASN,4594 // Internet Solutions Limited
 IP-ASN,209109 // DataSphere (H.K) Limited
 IP-ASN,154309 // Intelligent Cloud Limited
+IP-ASN,140096 // JINX CO., LIMITED
 IP-ASN,132168 // ESUN TECHNOLOGY INTERNATIONAL CO., LIMITED
 IP-ASN,9253 // New Media Group Limited
 IP-ASN,4646 // SunnyVision Limited
 IP-ASN,3661 // The Chinese University of Hong Kong
 IP-ASN,24334 // Cyberport Hong Kong
 IP-ASN,149014 // bo jing
-IP-ASN,140096 // JINX CO., LIMITED
 IP-ASN,138627 // Cato Networks, Inc.
 IP-ASN,138571 // SUPERCLOUDS LIMITED
 IP-ASN,132585 // SkyExchange Internet Access
@@ -145,16 +146,17 @@ IP-ASN,55350 // Virtual Switching Consultancy Limited (C/O VXRoutes Ltd)
 IP-ASN,45561 // 21/F, Tower 1 Enterprise Square, 9 Sheung Yuet Road, Kowloon Bay, Hong Kong
 IP-ASN,38166 // Standard Chartered Bank (Hong Kong) Limited.Banking and
 IP-ASN,23749 // HKCOLO ltd. Internet Service Provider
+IP-ASN,199073 // IMPLETECH LIMITED
 IP-ASN,137443 // ChangLian Network Technology Co., Limited
 IP-ASN,134365 // Ansheng Network Technology Co., Limited
 IP-ASN,10032 // BDX DC Services (HK) Limited
 IP-ASN,9263 // HKT Limited
 IP-ASN,7577 // Vocational Training Council Hong Kong
 IP-ASN,7479 // KDD HONG KONG LIMITED
+IP-ASN,64078 // FLAT/RM 101A 1F
 IP-ASN,55334 // Access Solutions Limited
 IP-ASN,38819 // HKCSL GPRS NETWORK
 IP-ASN,23875 // CSL Limited
-IP-ASN,199073 // IMPLETECH LIMITED
 IP-ASN,17537 // HKBN JOS Synergy (HK) Limited
 IP-ASN,141167 // AgotoZ HK Limited
 IP-ASN,136574 // Crewish Consultancy Limited
@@ -164,7 +166,6 @@ IP-ASN,9925 // VDC Powerbase Hong Kong Data Centers Limited
 IP-ASN,9232 // Ntte Global Network (Brand Name)
 IP-ASN,9221 // HSBC HongKong
 IP-ASN,7540 // HongKong Commercial Internet Exchange
-IP-ASN,64078 // FLAT/RM 101A 1F
 IP-ASN,24449 // Electrical and Mechanical Services Department
 IP-ASN,135386 // LinkChina Telecom Global Limited.
 IP-ASN,9732 // Digital Policy Office, HKSARG
@@ -185,7 +186,7 @@ IP-ASN,58708 // CRP-HK
 IP-ASN,45590 // Hutch Connect
 IP-ASN,18218 // HK Science & Technology Parks Corporation
 IP-ASN,140881 // HGC Global Communications Limited
-IP-ASN,139021 // West263 International Limited
+IP-ASN,136491 // TIDALPORT INTERNATIONAL LIMITED
 IP-ASN,133380 // Layerstack Limited
 IP-ASN,132839 // POWER LINE DATACENTER
 IP-ASN,197196 // PANSTAR CLOUD LIMITED
@@ -193,7 +194,6 @@ IP-ASN,152905 // WEBSITE TECHNOLOGY LIMITED
 IP-ASN,148996 // GLOBAL COMMUNICATION NETWORK LIMITED
 IP-ASN,141884 // Immerse Networks Limited
 IP-ASN,141419 // CHINA MOBILE INTERNATIONAL (THAILAND) LTD.
-IP-ASN,136491 // TIDALPORT INTERNATIONAL LIMITED
 IP-ASN,136038 // HDTIDC LIMITED
 IP-ASN,135392 // MillenialHost Limited
 IP-ASN,45496 // Intersoft Web Services Limited Internet Service Provider Hong Kong
@@ -236,11 +236,13 @@ IP-ASN,150150 // AISANIE DATA SERVICES LIMITED
 IP-ASN,149416 // TIANFENG (HONG KONG) COMMUNICATIONS LIMITED
 IP-ASN,149002 // HONG KONG ORIENTAL SCIENCE AND TECHNOLOGY CO., LIMITED
 IP-ASN,141174 // INTELLIGENT CONNECTION LIMITED
+IP-ASN,139594 // IPv4 Superhub Limited
 IP-ASN,138607 // CAMBO (HK) TECHNOLOGY (I.S.P) CO., LIMITED
 IP-ASN,138152 // YISU CLOUD LTD
 IP-ASN,137386 // Child Wisdom Limited
 IP-ASN,136493 // Earth Network Technology (HongKong) Co., Limited
 IP-ASN,134428 // Edge Cloud Globe Co., Limited
+IP-ASN,133731 // Cloudie Limited
 IP-ASN,133322 // XIMBO Internet Limited
 IP-ASN,133073 // TELEGLOBAL COMMUNICATION SERVICES LIMITED
 IP-ASN,60024 // HK CEDOC LIMITED
@@ -260,6 +262,7 @@ IP-ASN,206675 // PAN-LIAN TECHNOLOGY CO., LIMITED
 IP-ASN,203997 // XTDef Limited
 IP-ASN,202036 // EXTREME COMMUNICATIONS TECHNOLOGY LIMITED
 IP-ASN,17814 // ComNet Telecom International Ltd. AS number.
+IP-ASN,155078 // ArcNode (Asia Pacific) Holdings Limited
 IP-ASN,154320 // Arriga International Limited
 IP-ASN,151662 // Sangfor
 IP-ASN,151630 // Yun Zhong Technology Limited
@@ -272,7 +275,6 @@ IP-ASN,142019 // GZ REMITTANCE (CHINA) INDUSTRY LIMITED
 IP-ASN,141159 // Incomparable(HK)Network Co., Limited
 IP-ASN,140595 // YunJie Communication HK Company Limited
 IP-ASN,140591 // HK TESUCH GLOBAL CO., LIMITED
-IP-ASN,139594 // IPv4 Superhub Limited
 IP-ASN,138994 // China International Business Limited
 IP-ASN,138542 // ZT Information Network Co., Limited
 IP-ASN,136049 // FIL Asia Holdings Pte Limited
@@ -281,7 +283,6 @@ IP-ASN,134544 // Cenbong Int'l Holdings Limited
 IP-ASN,133948 // DONGFONG INC LIMITED
 IP-ASN,133861 // SonderCloud Limited
 IP-ASN,133744 // Better Cloud Limited
-IP-ASN,133731 // Cloudie Limited
 IP-ASN,133201 // ABCDE GROUP
 IP-ASN,133041 // Tianxin Group Co., Limited
 IP-ASN,131337 // Block B, Manulife Financial Center
@@ -326,7 +327,7 @@ IP-ASN,17975 // AS # for peering purpose with IX and ISP.
 IP-ASN,17888 // SingTel Hong Kong Limited
 IP-ASN,17764 // Hong Kong Metropolitan University
 IP-ASN,17485 // Trade and Industry Department, the Government of the Hong Kong Special Administrative Region
-IP-ASN,155078 // ArcNode (Asia Pacific) Holdings Limited
+IP-ASN,154561 // CEX Limited
 IP-ASN,154206 // CDN1.com Limited
 IP-ASN,154204 // Shine Effort Inc Limited
 IP-ASN,154177 // LIGHT NODE LIMITED
@@ -442,7 +443,6 @@ IP-ASN,17653 // Globecast Asia Pte Ltd
 IP-ASN,17619 // POWERNETIX
 IP-ASN,17487 // Industrial and Commercial Bank
 IP-ASN,154675 // Hospital Authority
-IP-ASN,154561 // CEX Limited
 IP-ASN,154488 // IoT Innovation Technologies Company Limited
 IP-ASN,153766 // One Link (HK) Technology Co., Limited
 IP-ASN,153757 // IMC NETWORKS LIMITED
@@ -451,7 +451,6 @@ IP-ASN,153494 // XRUI TECHNOLOGY LIMITED
 IP-ASN,152712 // Nanyang Commercial Bank, Limited
 IP-ASN,151970 // OceanBlue Cloud Technology Limited
 IP-ASN,151828 // Globex Telecom Group Limited
-IP-ASN,151797 // CTCSCI TECH LIMITED
 IP-ASN,151466 // WENWANG INFORMATION TECHNOLOGY LIMITED
 IP-ASN,151407 // Hytron Network Services Limited
 IP-ASN,150666 // SMBC Capital Markets (Asia) Limited
@@ -513,6 +512,7 @@ IP-ASN,134368 // Ark Group International (Hong Kong) Limited
 IP-ASN,134175 // UNIT A17,9/F SILVERCORP INT'L TOWER 707-713 NATHAN RD
 IP-ASN,133955 // World-Link International
 IP-ASN,133953 // Mega Target Communication Limited
+IP-ASN,133793 // ABN Amro Clearing Sydney Pty Ltd
 IP-ASN,133747 // TRIUMPH DYNASTY Limited
 IP-ASN,133484 // Tung Wah College Limited
 IP-ASN,133153 // IPv4 Superhub Limited
@@ -685,6 +685,7 @@ IP-ASN,152128 // Leisure and Cultural Services Department
 IP-ASN,152121 // Atto Digital Information Technology (Hong Kong) Limited
 IP-ASN,152111 // CTCSCI TECH LIMITED
 IP-ASN,151990 // Hong Kong GoSun Technology Limited
+IP-ASN,151797 // CTCSCI TECH LIMITED
 IP-ASN,151779 // Macarne Limited
 IP-ASN,151616 // HOSTLINK (HK) LIMITED
 IP-ASN,151492 // E-LINK CLOUD LIMITED
@@ -791,7 +792,6 @@ IP-ASN,134167 // CBRE Pty Limited
 IP-ASN,134098 // Licson Internet Service
 IP-ASN,134072 // WAY POWER LIMITED
 IP-ASN,133926 // Bank of Communications (Hong Kong) Limited
-IP-ASN,133793 // ABN Amro Clearing Sydney Pty Ltd
 IP-ASN,133762 // NETWORK JOINT (HK) LIMITED
 IP-ASN,133526 // HENGDA NETWORK LIMITED
 IP-ASN,133424 // Donghwa Telecom Co., Limited
@@ -819,6 +819,7 @@ IP-ASN,34567 // Next Limited
 IP-ASN,218969 // ZHICHENG YANG
 IP-ASN,218868 // Hongning Intelligent International Limited
 IP-ASN,218158 // Leihua Chen
+IP-ASN,218042 // JOYSOL TECHNOLOGY LIMITED
 IP-ASN,217796 // Higan Sakura Technologies Limited
 IP-ASN,215958 // FENGYE NETWORKS LIMITED
 IP-ASN,214989 // Hau Kit Wong

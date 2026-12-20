@@ -1,5 +1,5 @@
 // ASN Information in Japan. (https://github.com/missuo/ASN-China) 
-// Last Updated: UTC 2026-12-19 19:22:10
+// Last Updated: UTC 2026-12-20 19:39:32
 // Made by Vincent, All rights reserved. 
 
 IP-ASN,214675 // Hidenori Matsuo
@@ -20,8 +20,8 @@ IP-ASN,7522 // STNet, Incorporated
 IP-ASN,9605 // NTT DOCOMO, INC.
 IP-ASN,9354 // Community Network Center Inc.
 IP-ASN,18283 // Chupicom Inc.
-IP-ASN,4713 // NTT DOCOMO BUSINESS,Inc.
 IP-ASN,54415 // Wiz & Associates K.K.
+IP-ASN,4713 // NTT DOCOMO BUSINESS,Inc.
 IP-ASN,2519 // ARTERIA Networks Corporation
 IP-ASN,150363 // SoftEther Corporation
 IP-ASN,7679 // QTnet,Inc.
@@ -42,13 +42,13 @@ IP-ASN,139076 // EnjoyVC Japan Corporation
 IP-ASN,138384 // Rakuten Mobile Network, Inc.
 IP-ASN,131948 // FORNEXT Inc.
 IP-ASN,9595 // NTT-ME Corporation
+IP-ASN,10000 // Nagasaki Cable Media Inc.
 IP-ASN,9997 // Suzuka Cable Co.,Ltd
 IP-ASN,9993 // ITOCHU Techno-Solutions Corporation
 IP-ASN,18282 // Tonami System Solutions Co., Ltd.
-IP-ASN,4685 // Asahi Net
 IP-ASN,7524 // ITEC HANKYU HANSHIN CO.,LTD.
+IP-ASN,4685 // Asahi Net
 IP-ASN,3258 // xTom Japan Corporation
-IP-ASN,10000 // Nagasaki Cable Media Inc.
 IP-ASN,7506 // GMO Internet, Inc.
 IP-ASN,45686 // INTERNET MULTIFEED CO.
 IP-ASN,2527 // Sony Network Communications Inc.
@@ -79,11 +79,11 @@ IP-ASN,138968 // rainbow network limited
 IP-ASN,10004 // Phoenix Communications Inc.
 IP-ASN,45691 // DODO K.K.
 IP-ASN,18094 // Tokyo Cable Network.,INC
-IP-ASN,17685 // SQUARE ENIX CO., LTD.
 IP-ASN,7682 // HOKKAIDO TELECOMMUNICATIONS NETWORK Co., Inc.
 IP-ASN,7660 // Asia Pacific Advanced Network - Japan
 IP-ASN,23629 // Obihiro City Cable Co.,Ltd.
 IP-ASN,17958 // Kasaoka Cable Vision Co,LTD.
+IP-ASN,17685 // SQUARE ENIX CO., LTD.
 IP-ASN,10019 // Matsusaka Cable-TV Station Inc.
 IP-ASN,9371 // SAKURA Internet Inc.
 IP-ASN,2514 // NTT PC Communications, Inc.
@@ -162,7 +162,6 @@ IP-ASN,146974 // Woven by Toyota, Inc.
 IP-ASN,9621 // OTNet Co.,Inc.
 IP-ASN,7676 // TAM Co., Ltd.
 IP-ASN,7667 // KDDI Research, Inc.
-IP-ASN,63774 // Kamoike.net LLP
 IP-ASN,45687 // Minamikyusyu CableTV Net Inc.
 IP-ASN,38639 // NTT DOCOMO BUSINESS, Inc.
 IP-ASN,38074 // SDCC Japan-West Area
@@ -189,6 +188,7 @@ IP-ASN,131933 // TAMA Television Co., Ltd
 IP-ASN,131911 // HONJYO CABLE VISION CO., LTD.
 IP-ASN,9615 // TOYOHASHI CABLE NETWORK INC.
 IP-ASN,63997 // Tsukaeru.net, Web Hosting Company, Japan
+IP-ASN,63774 // Kamoike.net LLP
 IP-ASN,59097 // Okinawa Cross Head Co., Ltd.
 IP-ASN,4697 // Nippon Telegraph and Telephone Corporation
 IP-ASN,24289 // Kagawa T.V Broadcast Network Co,.Ltd
@@ -254,6 +254,7 @@ IP-ASN,58791 // GMO Internet, Inc.
 IP-ASN,23774 // Japan Registry Service Co., Ltd.
 IP-ASN,18264 // Seikei Eizo Network Inc.
 IP-ASN,152324 // 3XNET Co., Ltd.
+IP-ASN,137508 // Toko Communications Co., Ltd.
 IP-ASN,131965 // XServer Cloud Inc.
 IP-ASN,9609 // BBIX, Inc.
 IP-ASN,63800 // SERVER-G Group
@@ -271,26 +272,25 @@ IP-ASN,55392 // INTERNET MULTIFEED CO.
 IP-ASN,38649 // The University of Electro-Communications
 IP-ASN,24282 // KAGOYA JAPAN Inc.
 IP-ASN,152873 // Neodyland
-IP-ASN,151371 // PAINA Information Development
 IP-ASN,139345 // Hyve Managed Hosting Corp Inc
-IP-ASN,137508 // Toko Communications Co., Ltd.
-IP-ASN,131159 // Yamagata University
 IP-ASN,9999 // AT TOKYO Corporation
 IP-ASN,59093 // IMABARI CATV CORPORATION
 IP-ASN,51044 // Kazuki Yamaguchi
-IP-ASN,38656 // Loutres
 IP-ASN,24295 // PacketFabric (Japan) Co., Ltd.
 IP-ASN,23836 // RELATION Co., Ltd.
 IP-ASN,17940 // CYBER LINKS Co.,Ltd.
+IP-ASN,151371 // PAINA Information Development
 IP-ASN,146976 // Kvision Co.,Ltd.
 IP-ASN,131976 // INTERNET MULTIFEED CO.
 IP-ASN,131925 // FAMILY NET JAPAN INCORPORATED
+IP-ASN,131159 // Yamagata University
 IP-ASN,9357 // NRI SecureTechnologies, Ltd.
 IP-ASN,7664 // HARENET INC.
 IP-ASN,63805 // Ryobi Systems Co., Ltd.
 IP-ASN,58648 // AT-I, Inc.
 IP-ASN,4723 // Dolphin
 IP-ASN,45679 // Tatsumi, Tomo
+IP-ASN,38656 // Loutres
 IP-ASN,2510 // FUJITSU LIMITED
 IP-ASN,24477 // NetApp, Inc.
 IP-ASN,23642 // OBIS
