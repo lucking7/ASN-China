@@ -1,5 +1,5 @@
 // ASN Information in Singapore. (https://github.com/missuo/ASN-China) 
-// Last Updated: UTC 2026-12-24 20:54:37
+// Last Updated: UTC 2026-12-25 20:57:05
 // Made by Vincent, All rights reserved. 
 
 IP-ASN,24482 // SG.GS
@@ -15,8 +15,8 @@ IP-ASN,139057 // Edgenext Legend Dynasty Pte. Ltd.
 IP-ASN,133210 // EN Technologies Pte Ltd
 IP-ASN,10122 // NETSTAR (SG) PTE. LTD.
 IP-ASN,45474 // Nexusguard Pte. Ltd.
-IP-ASN,132132 // MyRepublic Ltd.
 IP-ASN,63949 // Akamai Connected Cloud
+IP-ASN,132132 // MyRepublic Ltd.
 IP-ASN,37989 // DCS1 Pte. Ltd.
 IP-ASN,137182 // BLUE WIRELESS PTE LTD
 IP-ASN,7473 // Singapore Telecommunications Ltd
@@ -38,22 +38,23 @@ IP-ASN,138699 // TIKTOK PTE. LTD.
 IP-ASN,10024 // LGA International
 IP-ASN,149290 // Cloud Telecommunications (S) PTE. LTD.
 IP-ASN,4844 // SuperInternet ACCESS Pte Ltd
-IP-ASN,23855 // Singapore Advanced Research and Education Network
 IP-ASN,137991 // Lifeway Singapore Pte. Ltd.
+IP-ASN,23855 // Singapore Advanced Research and Education Network
 IP-ASN,139225 // Whatbox Inc.
 IP-ASN,140577 // Ahrefs Pte Ltd
 IP-ASN,135530 // Acronis Asia Pte. Ltd
 IP-ASN,23856 // SPTEL PTE. LTD.
 IP-ASN,140719 // 201309973N
 IP-ASN,134363 // EZIT Solutions Pte Ltd
-IP-ASN,154343 // AGILENAAS GLOBAL SERVICE PTE.LTD
 IP-ASN,963 // N963 PTE. LTD.
+IP-ASN,154343 // AGILENAAS GLOBAL SERVICE PTE.LTD
 IP-ASN,142160 // JOYO TECHNOLOGY PTE. LTD.
 IP-ASN,134148 // SingAREN
 IP-ASN,138552 // RTB HOUSE PTE. LTD.
 IP-ASN,132829 // Nevigate Communications (S) Pte Ltd
 IP-ASN,7595 // Readyspace Cloud Services
 IP-ASN,134078 // NETPLUZ HOLDINGS PRIVATE LIMITED
+IP-ASN,56897 // REDSWITCHES PTE. LTD.
 IP-ASN,141995 // Contabo Asia Private Limited
 IP-ASN,64010 // BasicBrix LLP
 IP-ASN,197537 // WISDOM CLOUD INTERNET TECHNOLOGY PTE. LTD.
@@ -76,11 +77,10 @@ IP-ASN,150347 // Planisware Singapore Pte. Ltd
 IP-ASN,139883 // SPTEL PTE. LTD.
 IP-ASN,151358 // Finovy Pte. Ltd.
 IP-ASN,135409 // Kacific Broadband Satellites Pte Ltd
-IP-ASN,132816 // SimplerCloud Pte Ltd
 IP-ASN,7607 // JT TELECOM INTERNATIONAL PTE.LTD.
+IP-ASN,132816 // SimplerCloud Pte Ltd
 IP-ASN,152666 // ICDN TELECOM PTE. LTD.
 IP-ASN,139190 // Google Asia Pacific Pte. Ltd.
-IP-ASN,56897 // REDSWITCHES PTE. LTD.
 IP-ASN,17645 // ASN - NTT SINGAPORE PTE LTD
 IP-ASN,141384 // Internet Society Asia Limited
 IP-ASN,137535 // JT TELECOM INTERNATIONAL PTE.LTD.
