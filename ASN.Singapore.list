@@ -1,5 +1,5 @@
 // ASN Information in Singapore. (https://github.com/missuo/ASN-China) 
-// Last Updated: UTC 2026-12-25 20:57:05
+// Last Updated: UTC 2026-12-26 19:46:22
 // Made by Vincent, All rights reserved. 
 
 IP-ASN,24482 // SG.GS
@@ -7,8 +7,8 @@ IP-ASN,132337 // Axclusive
 IP-ASN,18106 // Viewqwest Pte Ltd
 IP-ASN,64049 // Reliance Jio Infocomm Pte Ltd Singapore
 IP-ASN,139341 // ACE
-IP-ASN,38001 // NewMedia Express Pte Ltd
 IP-ASN,4657 // StarHub Ltd
+IP-ASN,38001 // NewMedia Express Pte Ltd
 IP-ASN,151326 // DCConnect Communication Pte. Ltd.
 IP-ASN,24115 // Equinix
 IP-ASN,139057 // Edgenext Legend Dynasty Pte. Ltd.
@@ -25,15 +25,15 @@ IP-ASN,208959 // SlashN Services Pte. Ltd.
 IP-ASN,152144 // LIGHTSTORM ASIA PTE. LTD.
 IP-ASN,212628 // ARTRUBY PTE. LTD.
 IP-ASN,154324 // AltusCloud Pte. Ltd.
-IP-ASN,17547 // M1 NET LTD
 IP-ASN,56308 // TELEKOMUNIKASI INDONESIA INTERNATIONAL, PTE.LTD
+IP-ASN,17547 // M1 NET LTD
 IP-ASN,131219 // Indosat Singapore Pte. Ltd.
 IP-ASN,4773 // MobileOne Ltd. Mobile/Internet Service Provider Singapore
 IP-ASN,931 // Hyonix
-IP-ASN,4628 // Pacific Internet Pte Ltd
-IP-ASN,150436 // Byteplus Pte. Ltd.
-IP-ASN,3758 // SingNet
 IP-ASN,55518 // Singapore Internet Exchange Limited
+IP-ASN,4628 // Pacific Internet Pte Ltd
+IP-ASN,3758 // SingNet
+IP-ASN,150436 // Byteplus Pte. Ltd.
 IP-ASN,138699 // TIKTOK PTE. LTD.
 IP-ASN,10024 // LGA International
 IP-ASN,149290 // Cloud Telecommunications (S) PTE. LTD.
@@ -41,9 +41,9 @@ IP-ASN,4844 // SuperInternet ACCESS Pte Ltd
 IP-ASN,137991 // Lifeway Singapore Pte. Ltd.
 IP-ASN,23855 // Singapore Advanced Research and Education Network
 IP-ASN,139225 // Whatbox Inc.
+IP-ASN,23856 // SPTEL PTE. LTD.
 IP-ASN,140577 // Ahrefs Pte Ltd
 IP-ASN,135530 // Acronis Asia Pte. Ltd
-IP-ASN,23856 // SPTEL PTE. LTD.
 IP-ASN,140719 // 201309973N
 IP-ASN,134363 // EZIT Solutions Pte Ltd
 IP-ASN,963 // N963 PTE. LTD.
@@ -80,8 +80,8 @@ IP-ASN,135409 // Kacific Broadband Satellites Pte Ltd
 IP-ASN,7607 // JT TELECOM INTERNATIONAL PTE.LTD.
 IP-ASN,132816 // SimplerCloud Pte Ltd
 IP-ASN,152666 // ICDN TELECOM PTE. LTD.
-IP-ASN,139190 // Google Asia Pacific Pte. Ltd.
 IP-ASN,17645 // ASN - NTT SINGAPORE PTE LTD
+IP-ASN,139190 // Google Asia Pacific Pte. Ltd.
 IP-ASN,141384 // Internet Society Asia Limited
 IP-ASN,137535 // JT TELECOM INTERNATIONAL PTE.LTD.
 IP-ASN,17819 // Equinix Asia Pacific
@@ -136,7 +136,6 @@ IP-ASN,154742 // Hanso Pte Ltd
 IP-ASN,151610 // HUAWEI INTERNATIONAL PTE. LTD.
 IP-ASN,151609 // GREYWOLF NETWORKS PTE. LTD.
 IP-ASN,151495 // Lelantos Pte Ltd
-IP-ASN,151361 // THE CUBICLEREBELS PTE LTD 100 PECK SEAH STREET, # 08-14, PS100, SINGAPORE 079333
 IP-ASN,149493 // HRT SG PTE. LTD.
 IP-ASN,140592 // GOVERNMENT TECHNOLOGY AGENCY
 IP-ASN,138433 // GMO GlobalSign Pte Ltd
@@ -166,6 +165,7 @@ IP-ASN,1825 // SetClear Pte. Ltd.
 IP-ASN,17617 // Nanyang Polytechnic
 IP-ASN,155126 // CODZEN PTE. LTD.
 IP-ASN,154438 // Superstify Technology Pte Ltd
+IP-ASN,151361 // THE CUBICLEREBELS PTE LTD 100 PECK SEAH STREET, # 08-14, PS100, SINGAPORE 079333
 IP-ASN,142066 // Northern Point Technology Private Limited
 IP-ASN,140929 // T20025
 IP-ASN,140928 // T20025
