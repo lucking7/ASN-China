@@ -1,5 +1,5 @@
 // ASN Information in Japan. (https://github.com/missuo/ASN-China) 
-// Last Updated: UTC 2026-12-29 21:56:47
+// Last Updated: UTC 2026-12-30 21:41:59
 // Made by Vincent, All rights reserved. 
 
 IP-ASN,59105 // Home NOC Operators Group
@@ -24,8 +24,8 @@ IP-ASN,54415 // Wiz & Associates K.K.
 IP-ASN,4713 // NTT DOCOMO BUSINESS,Inc.
 IP-ASN,2519 // ARTERIA Networks Corporation
 IP-ASN,150363 // SoftEther Corporation
-IP-ASN,17686 // ACCELIA
 IP-ASN,7679 // QTnet,Inc.
+IP-ASN,17686 // ACCELIA
 IP-ASN,10010 // TOKAI Communications Corporation
 IP-ASN,38631 // LY Corporation
 IP-ASN,55569 // Criteo APAC
@@ -44,12 +44,12 @@ IP-ASN,138384 // Rakuten Mobile Network, Inc.
 IP-ASN,9595 // NTT-ME Corporation
 IP-ASN,9997 // Suzuka Cable Co.,Ltd
 IP-ASN,9993 // ITOCHU Techno-Solutions Corporation
-IP-ASN,45686 // INTERNET MULTIFEED CO.
 IP-ASN,18282 // Tonami System Solutions Co., Ltd.
-IP-ASN,4685 // Asahi Net
 IP-ASN,7524 // ITEC HANKYU HANSHIN CO.,LTD.
-IP-ASN,3258 // xTom Japan Corporation
+IP-ASN,4685 // Asahi Net
+IP-ASN,45686 // INTERNET MULTIFEED CO.
 IP-ASN,10000 // Nagasaki Cable Media Inc.
+IP-ASN,3258 // xTom Japan Corporation
 IP-ASN,7506 // GMO Internet, Inc.
 IP-ASN,4694 // IDC Frontier Inc.
 IP-ASN,2527 // Sony Network Communications Inc.
@@ -57,16 +57,16 @@ IP-ASN,24284 // CyberAgent, Inc.
 IP-ASN,18081 // Kintetsu Cable Network Co., Ltd.
 IP-ASN,9824 // JCOM Co., Ltd.
 IP-ASN,9607 // BroadBand Tower, Inc.
-IP-ASN,7530 // BroadBand Tower, Inc.
 IP-ASN,4680 // Mitsubishi Electric Information Network Corporation
 IP-ASN,23780 // CTB Media Inc.
 IP-ASN,131923 // MCAT Ltd.
+IP-ASN,9622 // Kurashiki Cable TV
 IP-ASN,7687 // TOYOTA SYSTEMS CORPORATION
+IP-ASN,7530 // BroadBand Tower, Inc.
 IP-ASN,7516 // TOHKnet Co.,Inc.
 IP-ASN,59126 // NCT CO.,LTD.
 IP-ASN,18126 // Chubu Telecommunications Company, Inc.
 IP-ASN,17939 // miyazaki cabletelevision network Co.,LTD
-IP-ASN,9622 // Kurashiki Cable TV
 IP-ASN,9351 // ZTV CO.,LTD
 IP-ASN,7511 // SYNAPSE Co.,Ltd.
 IP-ASN,24279 // SENDAI CATV CO.,LTD.
@@ -109,12 +109,12 @@ IP-ASN,7668 // Hokuriku Telecommunication Network Co.
 IP-ASN,17514 // Otsuka Corp.
 IP-ASN,131930 // Tokyo Broadcasting System Television, Inc.
 IP-ASN,24259 // kanuma cable television Corporation
+IP-ASN,18150 // NetComBB Co.,Ltd.
 IP-ASN,18077 // Yamaguchi Cable Vision Co.,Ltd
 IP-ASN,17955 // Densan Co., Ltd.
 IP-ASN,17682 // 296 BROAD NET Com Inc
 IP-ASN,150359 // Cable Television TOYAMA Inc.
 IP-ASN,139468 // DC Communications Inc.
-IP-ASN,18150 // NetComBB Co.,Ltd.
 IP-ASN,18135 // BTV CO.,LTD.
 IP-ASN,152858 // Woven by Toyota, Inc.
 IP-ASN,146981 // Nekojarashi Inc.
@@ -129,13 +129,13 @@ IP-ASN,9374 // EDION Corporation
 IP-ASN,59107 // Hachinohe Cable Television Co.
 IP-ASN,55888 // Nintatsu Global Telecommunications Corporation
 IP-ASN,55376 // KCV Communications Co. Ltd.
+IP-ASN,17934 // National Institute of Information and Communications Technology
 IP-ASN,131952 // Asahikawa Cable Television Co., Ltd.
 IP-ASN,131937 // Joetsu Cable Vision
 IP-ASN,10002 // IGAUENO CABLE TELEVISION CO.,LTD
 IP-ASN,55391 // INTERNET MULTIFEED CO.
 IP-ASN,45677 // Isahaya Cable Media Co.,Ltd
 IP-ASN,23827 // Azumino Network Community TV
-IP-ASN,17934 // National Institute of Information and Communications Technology
 IP-ASN,131982 // Uenohara Broadband Communications Inc.
 IP-ASN,24277 // Okinawa Cable Network Inc.
 IP-ASN,24249 // JWAY co., Ltd.
@@ -182,6 +182,7 @@ IP-ASN,24263 // HONDA MOTOR Co., Ltd.
 IP-ASN,23820 // Rakuten Group, Inc.
 IP-ASN,23805 // Watarase Television Co.,Ltd
 IP-ASN,23775 // Tamashima TV Inc.
+IP-ASN,146979 // University of Nagasaki
 IP-ASN,131987 // MC Digital Realty, Inc.
 IP-ASN,131986 // ITOCHU Cable Systems Corp.
 IP-ASN,131933 // TAMA Television Co., Ltd
@@ -197,7 +198,6 @@ IP-ASN,18526 // DDPS Networks, LLC
 IP-ASN,173 // Nippon Telegraph and Telephone Corporation
 IP-ASN,152875 // MEEQ Inc.
 IP-ASN,146984 // INTERNET MULTIFEED CO.
-IP-ASN,146979 // University of Nagasaki
 IP-ASN,138033 // BBIX, Inc
 IP-ASN,131970 // Hikarinet Inc.
 IP-ASN,131955 // Kyoutou Cable Net Co Ltd
